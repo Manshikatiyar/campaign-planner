@@ -48,6 +48,4 @@ client (React, Vite) -> server/app.js (Express: auth, roles, gates, audit) -> se
 
 On Render: build command `npm install --include=dev && npm run build`, start command `npm start`. Set `MONGODB_URI`, `JWT_SECRET` and `DEMO_PASSWORD`, and allow the host in Atlas network access.
 
-## Use of AI tools
 
-I used Claude to generate the initial code, tests and README.
